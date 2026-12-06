@@ -18,7 +18,7 @@ defmodule SketchpadWeb.PadChannelTest do
   describe "after join" do
     setup config do
       {:ok, _return_from_join, socket} =
-        socket(nil, %{})
+        socket(SketchpadWeb.UserSocket, nil, %{})
         |> Phoenix.Socket.assign(:user_id, "123")
         |> Phoenix.Socket.assign(:inactive_time, config[:inactive_time])
         |> subscribe_and_join(SketchpadWeb.PadChannel, "pad:lobby", %{})
