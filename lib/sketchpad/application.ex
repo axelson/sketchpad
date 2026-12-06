@@ -11,6 +11,7 @@ defmodule Sketchpad.Application do
       SketchpadWeb.Telemetry,
       {DNSCluster, query: Application.get_env(:sketchpad, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: Sketchpad.PubSub},
+      SketchpadWeb.Presence,
       # Start a worker by calling: Sketchpad.Worker.start_link(arg)
       # {Sketchpad.Worker, arg},
       # Start to serve requests, typically the last entry
